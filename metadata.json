@@ -1,0 +1,6 @@
+{
+  "name": "LandslideGuard AI",
+  "description": "AI-Powered Early Warning & Landslide Risk Monitoring Platform for disaster prevention, GIS mapping, simulation, and authority response.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
